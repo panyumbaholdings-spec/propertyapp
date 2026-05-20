@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+    <title>Services | Isiqhawe Investments</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Theme -->
+    <script src="assets/js/theme-config.js"></script>
+
+    <!-- Custom Styles -->
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+        }
+
+        .service-card {
+            transition: all 0.35s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+        }
+
+        .service-image img {
+            transition: transform 0.6s ease;
+        }
+
+        .service-card:hover .service-image img {
+            transform: scale(1.08);
+        }
+
+        .gradient-overlay {
+            background:
+                linear-gradient(
+                    to right,
+                    rgba(2, 6, 23, 0.92),
+                    rgba(2, 6, 23, 0.68),
+                    rgba(2, 6, 23, 0.35)
+                );
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0%;
+            height: 2px;
+            background: #d4af37;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .stats-card {
+            backdrop-filter: blur(14px);
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-lg border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="assets/images/logo.png" alt="Isiqhawe Investments Logo" class="h-10 w-auto object-contain">
+                    <span class="text-2xl font-extrabold tracking-tight text-slate-900">Isiqhawe <span class="text-amber-500">Investments</span></span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-10">
+                    <a href="index.html" class="nav-link text-slate-600 hover:text-amber-500 font-medium">
+                        Home
+                    </a>
+
+                    <a href="about_us.html" class="nav-link text-slate-600 hover:text-amber-500 font-medium">
+                        About
+                    </a>
+
+                    <a href="services.html" class="nav-link active text-amber-500 font-semibold">
+                        Services
+                    </a>
+
+                    <a href="properties.html" class="nav-active font-medium">
+                        Properties
+                        </a>
+
+
+                    <a href="contact_us.html" class="nav-link text-slate-600 hover:text-amber-500 font-medium">
+                        Contact
+                    </a>
+
+                   <!-- CTA -->
+                    <a href="partner.html" class="bg-secondary text-primary px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition">
+
+                        List Your Property
+
+                     </a>
+                </div>
+
+                <!-- Mobile Button -->
+                <button class="md:hidden text-slate-900">
+                    <span class="material-symbols-outlined text-3xl">menu</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="relative min-h-[90vh] flex items-center overflow-hidden">
+
+        <div class="absolute inset-0">
+            <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiwBUqp6QwbFl-ABnwR6Ew0YEOVkSflQQdoU-Wbb6jPgzehhgZPmMzjAakpS2KJxOwpicTLAXfw3TVMc3ECyMFD-IOOkdjRA9Wo3xnFk5ubqywIeOo5Ey_Zal2dsVwq69uh5GO-12zsAz2gvb_IxdlbgzNuP4-NSR0_t7gYgWzkdQwjrSqDQG7LkBv8zkjfn_ZpNsc9wZyB2B8ZT1SCmykWX9NIO_XeEO5sJ7qDxbd5UoI2ZYkhCCv7R5LNh4bYkftufkjy6V_3fU"
+                alt="Modern skyline"
+                class="w-full h-full object-cover"
+            />
+        </div>
+
+        <div class="absolute inset-0 gradient-overlay"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-24">
+
+            <div class="max-w-3xl">
+                <span class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-sm font-semibold uppercase tracking-widest mb-8">
+                    Our Expertise
+                </span>
+
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-white mb-8">
+                    Strategic Services for
+                    <span class="text-amber-400">
+                        Sustainable Growth
+                    </span>
+                </h1>
+
+                <p class="text-lg md:text-xl text-slate-300 leading-relaxed max-w-2xl mb-10">
+                    We operate across property development, logistics,
+                    technology, and project oversight — building scalable
+                    ventures that shape Zimbabwe’s future economy.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#services"
+                       class="bg-amber-500 hover:bg-amber-400 text-slate-900 px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:-translate-y-1">
+                        Explore Services
+                    </a>
+
+                    <a href="contact_us.html"
+                       class="border border-white/30 hover:border-amber-400 hover:bg-white/10 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300">
+                        Schedule Consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+            <!-- Heading -->
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span class="text-amber-500 uppercase tracking-[0.3em] text-sm font-bold">
+                    Core Business Pillars
+                </span>
+
+                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mt-5 mb-6">
+                    Diversified Excellence
+                </h2>
+
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Our investment philosophy is rooted in strategic diversification,
+                    operational excellence, and long-term value creation.
+                </p>
+            </div>
+
+            <!-- Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                <!-- PROPERTY -->
+                <div class="service-card bg-white rounded-3xl overflow-hidden border border-slate-200">
+
+                    <div class="service-image h-72 overflow-hidden">
+                        <img
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo5ZoURWW5EZnFF0BvXFPAz5c4K4tg_0ETERevLxta6ybGC6xvDzQTyX5V2cWeROBy0qN2j6linbdFx_mCUHofYPpWZIS85z8fn2E8nu0-fm1pq1aAin9DMSzutsrn2NHDmO9nY9umBZkEwHf-v1aSzaZnlxMF4Uf03ZAexS22Y40pq5rN8sqlp_OqiaW5FsuBGWi7r4c5_8UJv6xQdctg9T2tudLbfeX1THaNJJF1R2azNb1lcrqkm7qHr_zSFh6UsyVAgCgFFVs"
+                            alt="Property Development"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+
+                    <div class="p-8">
+
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-2xl bg-amber-100 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-amber-500 text-4xl">
+                                    apartment
+                                </span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-3xl font-bold text-slate-900">
+                                    Property
+                                </h3>
+
+                                <p class="text-slate-500 mt-1">
+                                    Development & Asset Management
+                                </p>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            We develop and manage premium residential,
+                            commercial, and hospitality assets with a focus on
+                            long-term appreciation and institutional-grade
+                            portfolio growth.
+                        </p>
+
+                        <ul class="space-y-4 mb-10">
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Real Estate Acquisition & Development
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Luxury Hospitality Projects
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Strategic Asset Management
+                                </span>
+                            </li>
+                        </ul>
+
+                        <a href="contact_us.html"
+                           class="inline-flex items-center gap-2 font-semibold text-amber-500 hover:gap-4 transition-all duration-300">
+                            Partner With Us
+                            <span class="material-symbols-outlined">
+                                arrow_forward
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- LOGISTICS -->
+                <div class="service-card bg-white rounded-3xl overflow-hidden border border-slate-200">
+
+                    <div class="service-image h-72 overflow-hidden">
+                        <img
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx9mmDMg5nNmN5HYFf-iGqvWj3d2MdFI7UUpgRD0RgWYjJc0oqF-llm05HHNBDDdGc0VAnh4KFZtpyDiTQUDn-wO02vwL5yzUFpMmc5VwtmvOPJ9jt6utioK0f7F13SI5b-hGOq3tg3WF-1I7pT1lRcqLbv4DavFpINMtoPGI-kUw_JkcJGXXk4_3wXCMiKrqVc3XNam5XgiUyJanp7csgMYMHWmPcS5Fjs9e92_891lTIk9q09aBksw9ST-CgJdFuijlfW1DlGzk"
+                            alt="Logistics"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+
+                    <div class="p-8">
+
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-2xl bg-amber-100 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-amber-500 text-4xl">
+                                    local_shipping
+                                </span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-3xl font-bold text-slate-900">
+                                    Logistics
+                                </h3>
+
+                                <p class="text-slate-500 mt-1">
+                                    Transport & Supply Chain
+                                </p>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            We deliver intelligent transport and logistics
+                            solutions that optimize movement, efficiency,
+                            and commercial scalability across the region.
+                        </p>
+
+                        <ul class="space-y-4 mb-10">
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Enterprise Fleet Optimization
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Smart Delivery Ecosystems
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Supply Chain Intelligence
+                                </span>
+                            </li>
+                        </ul>
+
+                        <a href="contact_us.html"
+                           class="inline-flex items-center gap-2 font-semibold text-amber-500 hover:gap-4 transition-all duration-300">
+                            Learn More
+                            <span class="material-symbols-outlined">
+                                arrow_forward
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TECHNOLOGY -->
+                <div class="service-card bg-white rounded-3xl overflow-hidden border border-slate-200">
+
+                    <div class="service-image h-72 overflow-hidden">
+                        <img
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKH8ywybknzcy8l67wsFtLx6acSz5H-cDqOOG3C2IpC2ox2Uv3htz7vHTk_rh2koELSy8rQHi9si6_MNepeXogNmsIXW8ZhhM6edoC9ItQNnjFD1GqWH4FnY1ju2GoHUAsiSfER-zhqOlvvYSemcf4x19FVm72ZrrB021pTunFZSEyjKoJEYFaqirYy2fCTQf4TJGGCI8pUS7h_nyij0-7Wed9_XnBi0o7BI2pCApZ4dc2yGrU9BJhv8sP3qbnZWsrrZQ1UcBp5Hg"
+                            alt="Technology"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+
+                    <div class="p-8">
+
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-2xl bg-amber-100 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-amber-500 text-4xl">
+                                    terminal
+                                </span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-3xl font-bold text-slate-900">
+                                    Technology
+                                </h3>
+
+                                <p class="text-slate-500 mt-1">
+                                    Digital Innovation & Platforms
+                                </p>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            We build scalable software solutions and digital
+                            systems that empower enterprises through automation,
+                            analytics, and operational intelligence.
+                        </p>
+
+                        <ul class="space-y-4 mb-10">
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Enterprise Software Systems
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    SaaS & Digital Platforms
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    AI & Digital Transformation
+                                </span>
+                            </li>
+                        </ul>
+
+                        <a href="contact_us.html"
+                           class="inline-flex items-center gap-2 font-semibold text-amber-500 hover:gap-4 transition-all duration-300">
+                            Explore Solutions
+                            <span class="material-symbols-outlined">
+                                arrow_forward
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PROJECT OVERSIGHT -->
+                <div class="service-card bg-white rounded-3xl overflow-hidden border border-slate-200">
+
+                    <div class="service-image h-72 overflow-hidden">
+                        <img
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqxUdBACzsIbBBZN3BEu-JUZydUQ51zgejNfZIzUZdNGaEqPEvrCQWYsPCgQMHX8btUOzbKD8ad2GFpLuJt3fH1TMygEEjcUxpRHiHN72tUoyIxNFUu2UP7HxFjgmmseUgbHOS3077mmTV0kx-rjmCpnzWQuafd7k_td7tzxuTm9p2WmZAEoyJetlMU_CdPF-pBuFJAb-5HgeSCgTewx0hX3LTGZ4NHthuImUt-mGMJ7osb5nltvkYayMmL4Iq-o7W1IeZeSwzxa8"
+                            alt="Project Oversight"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+
+                    <div class="p-8">
+
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-2xl bg-amber-100 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-amber-500 text-4xl">
+                                    verified
+                                </span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-3xl font-bold text-slate-900">
+                                    Project Oversight
+                                </h3>
+
+                                <p class="text-slate-500 mt-1">
+                                    Construction & Infrastructure
+                                </p>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            We represent client interests across major
+                            developments by ensuring accountability,
+                            quality control, risk management, and transparency.
+                        </p>
+
+                        <ul class="space-y-4 mb-10">
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Fiduciary Client Representation
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Construction Quality Assurance
+                                </span>
+                            </li>
+
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-amber-500">
+                                    check_circle
+                                </span>
+                                <span class="text-slate-700">
+                                    Risk & Compliance Reporting
+                                </span>
+                            </li>
+                        </ul>
+
+                        <a href="contact_us.html"
+                           class="inline-flex items-center gap-2 font-semibold text-amber-500 hover:gap-4 transition-all duration-300">
+                            Engage Experts
+                            <span class="material-symbols-outlined">
+                                arrow_forward
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT SECTION -->
+    <section class="relative py-24 bg-slate-950 overflow-hidden">
+
+        <div class="absolute top-0 left-0 w-96 h-96 bg-amber-500/10 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-amber-500/10 blur-[120px] rounded-full"></div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+
+            <div class="text-center mb-16">
+                <span class="text-amber-400 uppercase tracking-[0.3em] text-sm font-bold">
+                    Impact & Scale
+                </span>
+
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mt-5 mb-6">
+                    Built for Long-Term Value
+                </h2>
+
+                <p class="text-slate-400 max-w-2xl mx-auto text-lg">
+                    We combine innovation, operational discipline, and strategic
+                    partnerships to create enduring impact across industries.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="stats-card rounded-3xl p-8 text-center">
+                    <div class="text-4xl md:text-5xl font-extrabold text-amber-400 mb-4">
+                        120+
+                    </div>
+
+                    <p class="text-slate-300 uppercase tracking-widest text-sm">
+                        Projects Delivered
+                    </p>
+                </div>
+
+                <div class="stats-card rounded-3xl p-8 text-center">
+                    <div class="text-4xl md:text-5xl font-extrabold text-amber-400 mb-4">
+                        15+
+                    </div>
+
+                    <p class="text-slate-300 uppercase tracking-widest text-sm">
+                        Years Combined Experience
+                    </p>
+                </div>
+
+                <div class="stats-card rounded-3xl p-8 text-center">
+                    <div class="text-4xl md:text-5xl font-extrabold text-amber-400 mb-4">
+                        4
+                    </div>
+
+                    <p class="text-slate-300 uppercase tracking-widest text-sm">
+                        Strategic Business Pillars
+                    </p>
+                </div>
+
+                <div class="stats-card rounded-3xl p-8 text-center">
+                    <div class="text-4xl md:text-5xl font-extrabold text-amber-400 mb-4">
+                        Regional
+                    </div>
+
+                    <p class="text-slate-300 uppercase tracking-widest text-sm">
+                        Growth Vision
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="bg-slate-900 rounded-[2rem] p-10 md:p-20 text-center relative overflow-hidden">
+
+                <div class="absolute inset-0 opacity-10">
+                    <div class="absolute top-0 right-0 w-72 h-72 bg-amber-500 rounded-full blur-[120px]"></div>
+                    <div class="absolute bottom-0 left-0 w-72 h-72 bg-amber-500 rounded-full blur-[120px]"></div>
+                </div>
+
+                <div class="relative z-10">
+
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">
+                        Let’s Build Something Valuable Together
+                    </h2>
+
+                    <p class="text-slate-300 text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
+                        Whether you're seeking strategic investment,
+                        project oversight, or scalable business solutions,
+                        our team is ready to collaborate.
+                    </p>
+
+                    <div class="flex flex-wrap justify-center gap-5">
+
+                        <a href="contact_us.html"
+                           class="bg-amber-500 hover:bg-amber-400 text-slate-900 px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:-translate-y-1">
+                            Contact Us
+                        </a>
+
+                        <a href="about_us.html"
+                           class="border border-white/20 hover:border-amber-400 hover:bg-white/10 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300">
+                            Learn About Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-800">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <h3 class="text-3xl font-extrabold text-white mb-5">
+                        Isiqhawe <span class="text-amber-400">Investments</span>
+                    </h3>
+
+                    <p class="text-slate-400 leading-relaxed max-w-lg">
+                        Building the future of African enterprise through
+                        strategic capital, innovation, and generational vision.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-5">
+                        Navigation
+                    </h4>
+
+                    <ul class="space-y-3 text-slate-400">
+                        <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+                        <li><a href="about_us.html" class="hover:text-amber-400 transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-amber-400 transition">Services</a></li>
+                        <li><a href="contact_us.html" class="hover:text-amber-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-5">
+                        Contact
+                    </h4>
+
+                    <ul class="space-y-3 text-slate-400">
+                        <li>Gweru, Zimbabwe</li>
+                        <li>0542258198</li>
+                        <li>panyumbaholdings@gmail.com</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="border-t border-slate-800 mt-16 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+
+                <p class="text-slate-500 text-sm text-center md:text-left">
+                    © 2026 Isiqhawe Investments. All rights reserved.
+                </p>
+
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-500">
+                    <a href="privacy_policy.html" class="hover:text-amber-400 transition">
+                        Privacy Policy
+                    </a>
+
+                    <a href="terms_of_service.html" class="hover:text-amber-400 transition">
+                        Terms of Service
+                    </a>
+
+                    <a href="investor_relations.html" class="hover:text-amber-400 transition">
+                        Investor Relations
+                    </a>
+
+                    <a href="global_offices.html" class="hover:text-amber-400 transition">
+                        Global Offices
+                    </a>
+
+                    <a href="careers.html" class="hover:text-amber-400 transition">
+                        Careers
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/navigation.js"></script>
+</body>
+</html>

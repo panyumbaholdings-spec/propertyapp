@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury 4 Bedroom House",
+    "location": "Borrowdale, Harare",
+    "price": "$250,000",
+    "type": "sale",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "parking": 2,
+    "description": "A premium luxury home located in Borrowdale with modern architecture, swimming pool and landscaped gardens.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBwiKVrlls6-iY7yLwF0kNHp6ocrCrGA1awPB_XI4OFGx1OTDBrLjd9mC9hylkuCASDIFve_JBh4HnV6z2qIMmwkJcTu8yfQ2j31nTW5OSi1CIFNDF65TdxxaUV4LS33EmZn7xc5CUV4bfi3aLmAbdlMLJydpa2orB0uElfFn7TPtdafFOQ7aLGaX6ENQ59a7OKQBOH-dXJweha_nfomC_f5MqcUyb6bR467x32sfEkolvWBGb9eKsCxeEHrDsR6A76YUzB_GNwenQ",
+    "images": [
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuBwiKVrlls6-iY7yLwF0kNHp6ocrCrGA1awPB_XI4OFGx1OTDBrLjd9mC9hylkuCASDIFve_JBh4HnV6z2qIMmwkJcTu8yfQ2j31nTW5OSi1CIFNDF65TdxxaUV4LS33EmZn7xc5CUV4bfi3aLmAbdlMLJydpa2orB0uElfFn7TPtdafFOQ7aLGaX6ENQ59a7OKQBOH-dXJweha_nfomC_f5MqcUyb6bR467x32sfEkolvWBGb9eKsCxeEHrDsR6A76YUzB_GNwenQ",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuDvaF4OOYsip7tFE6cFfoCrsI2p0BxXwsHDNBoie7ummPxRaJ7Hgkq11NAnQ1rxKgFdUo6QpRSnbjV2i9BCg7xZO_JgQoeaV4l5BBcptcWUYROisiEHWbCAHgnNJoKo4vkLLC6eeN3EXXey3BBm9qNIQyP2IWj2WeG1s6olksEHv-j2Mby6T4bPHxqPDdTdVvY7ogGp3GMpAQRmfj7veiS1oIZYQOsR673Hpc6VLiQajA7_6PcCQe6APx2PQSjO40sPMWQ1sBFs7iA",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCa73ECafKAVRK9RQdt77Gg5qpXKL18qLP4lBCJi0iSvnSNfsz5np2DjeMlby3BVMxzbDD401qf19AliqJnOrDes5MHn9HL2Sf3ijFKcawgph_VEG42HCdApmi6LokiqXjpAdE3NXK16DnssQZQnrqqUahlknINzm7F_W9OwHLAc6vbRQNx1oGgi8aI78U3vTjjnK641f6WKawpgLT4HTHcsZiFtXHT2UgnUmRV0N0AC6tjIZEUQf5YXuPk9fDSDSkAUjOWr6nwo4c",
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCAXGgJf0yDax_tiK-gQsxt0Qto2-AkrYH854PQxvsCSCsOkkIdWEf8_xMn6fd2GEk4kTa-a56T41QohXD_FjdlJmVFrENO9NlzpNJuRGndZQv_7x44t2-v_glfcxLFWNbCPAxVS4fzoe8em2uBAPPpDZkcpBGrznR10Y3sttqJ2UBJYbxMYIxXP5YTm_tXMVEbc2aDXi0HGQee26F1n0DO1oV-VCG_OpRUXBBNKwFna64T8wmPDHli7BnQuaYaRVf78GvCutjp2YA"
+    ],
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121516.48972820986!2d30.9859267139265!3d-17.766324888126848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1931a4e706b17161%3A0xa1c0385fc5cbbfaa!2sBorrowdale%2C%20Harare%2C%20Zimbabwe!5e0!3m2!1sen!2sus!4v1716062751347!5m2!1sen!2sus"
+  },
+  {
+    "id": 2,
+    "title": "Modern Commercial Suite",
+    "location": "Avondale, Harare",
+    "price": "$800/mo",
+    "type": "rent",
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "parking": 10,
+    "description": "Modern office suite with fiber internet and conference facilities.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAErZixVNKBoH4HU6UjmljKLq5psALIKG_BR0Az34Cbg5ymGiG0vc4MkRbkK_o1LiIAmlzLogEw63_dGEzkTB2E1SDkfllLt7s-4mh1EFOajrykFiCf_V2SaJSzBsZmkm9jaqqsyPXh9mdYf2fpDLWc5Xn3DYqVkHdHPpbcRjNBr3qThfwzMyJUaHp0rUMtYAArOoRzKwKa8ljbmlgoocayDNaVj50Y8nsKBDM5fOkapQVfEk4IhtzoZt4wDwWxTdI5BlhJVl9_g1Y",
+    "images": [
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuAErZixVNKBoH4HU6UjmljKLq5psALIKG_BR0Az34Cbg5ymGiG0vc4MkRbkK_o1LiIAmlzLogEw63_dGEzkTB2E1SDkfllLt7s-4mh1EFOajrykFiCf_V2SaJSzBsZmkm9jaqqsyPXh9mdYf2fpDLWc5Xn3DYqVkHdHPpbcRjNBr3qThfwzMyJUaHp0rUMtYAArOoRzKwKa8ljbmlgoocayDNaVj50Y8nsKBDM5fOkapQVfEk4IhtzoZt4wDwWxTdI5BlhJVl9_g1Y"
+    ],
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.155700871923!2d31.033663114881775!3d-17.8314115878153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1931a4f00b2182bb%3A0xbcc0e2b4be7e298!2sAvondale%2C%20Harare%2C%20Zimbabwe!5e0!3m2!1sen!2sus!4v1716062751347!5m2!1sen!2sus"
+  },
+  {
+    "id": 3,
+    "title": "Victoria Falls Executive Lodge",
+    "location": "Victoria Falls",
+    "price": "$150/night",
+    "type": "lodging",
+    "bedrooms": 8,
+    "bathrooms": 8,
+    "parking": 15,
+    "description": "Luxury tourism lodge overlooking the Zambezi River.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAjzVsmU9wkP5qiARkymA_XsKXIWTXmfX3MLmNIthhUQrrE2Ac6ej_Xcx1QFgXS_sRcjxYL4sbwPDxkAbvYJE1Nop30nyWIK6bqYsEjTu1TOYqCnMG0lKpuRYiLwTY6rE7qJwZo9jnKYyi02tO-Xuvx1c3FVOEGlwRFEdZNVA9JYuoqXw6NU5JkWhoOBN0-xmCUw4mc6l1aFbhhDjqm-HpuV0zfZibpJqt4I3-3hogcNAlTypA1to3hFn0aevPCdymI7C_aIYJtp8c",
+    "images": [
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuAjzVsmU9wkP5qiARkymA_XsKXIWTXmfX3MLmNIthhUQrrE2Ac6ej_Xcx1QFgXS_sRcjxYL4sbwPDxkAbvYJE1Nop30nyWIK6bqYsEjTu1TOYqCnMG0lKpuRYiLwTY6rE7qJwZo9jnKYyi02tO-Xuvx1c3FVOEGlwRFEdZNVA9JYuoqXw6NU5JkWhoOBN0-xmCUw4mc6l1aFbhhDjqm-HpuV0zfZibpJqt4I3-3hogcNAlTypA1to3hFn0aevPCdymI7C_aIYJtp8c"
+    ],
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15250.31065796677!2d25.8234346146059!3d-17.925562768560183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x193021be07c8702b%3A0xc3b83de089209425!2sVictoria%20Falls%2C%20Zimbabwe!5e0!3m2!1sen!2sus!4v1716062751347!5m2!1sen!2sus"
+  }
+]

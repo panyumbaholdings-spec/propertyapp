@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>Partner with Isiqhawe Investments</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        primary: "#0b1c3d",
+        secondary: "#d4af37",
+        background: "#f8f9ff",
+        surface: "#ffffff",
+        muted: "#6b7280",
+        border: "#e5e7eb"
+      },
+      fontFamily: {
+        display: ["Plus Jakarta Sans"],
+        body: ["Inter"]
+      }
+    }
+  }
+}
+</script>
+
+<style>
+.material-symbols-outlined{
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
+body{
+  font-family: 'Inter', sans-serif;
+}
+
+.glass{
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(12px);
+}
+
+.card-hover{
+  transition: all .3s ease;
+}
+
+.card-hover:hover{
+  transform: translateY(-6px);
+}
+
+.active-card{
+  border-color: #d4af37 !important;
+  background: rgba(212,175,55,.08);
+}
+</style>
+</head>
+
+<body class="bg-background text-gray-900">
+
+<!-- NAVBAR -->
+<nav class="sticky top-0 z-50 bg-primary/95 backdrop-blur-md border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="assets/images/logo.png" alt="Isiqhawe Investments Logo" class="h-10 w-auto object-contain">
+      <span class="text-white font-display text-2xl font-bold">Isiqhawe Investments</span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8 text-white/80">
+      <a href="index.html" class="hover:text-secondary transition">Home</a>
+      <a href="about_us.html" class="hover:text-secondary transition">About</a>
+      <a href="services.html" class="hover:text-secondary transition">Services</a>
+      <a href="index.html#featured" class="hover:text-secondary transition">Properties</a>
+      <a href="partner.html" class="text-secondary border-b border-secondary pb-1">Partner</a>
+      <a href="contact_us.html" class="hover:text-secondary transition">Contact</a>
+    </div>
+
+    <a href="#intents" id="getStartedBtn" class="bg-secondary text-primary px-5 py-2 rounded-lg font-semibold hover:opacity-90 inline-block">
+      Invest Now
+    </a>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="bg-primary text-white py-20">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="max-w-3xl">
+      <p class="uppercase tracking-[0.3em] text-secondary text-sm mb-4">
+        Property Partnership Portal
+      </p>
+
+      <h1 class="font-display text-5xl font-bold leading-tight mb-6">
+        Partner with Isiqhawe Investments
+      </h1>
+
+      <p class="text-lg text-white/70 leading-relaxed">
+        Select the service that best matches your property goals and continue
+        through our guided onboarding process.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- MAIN -->
+<main class="max-w-7xl mx-auto px-6 py-16">
+
+  <div class="grid lg:grid-cols-12 gap-10">
+
+    <!-- LEFT -->
+    <div class="lg:col-span-8 space-y-10">
+
+      <!-- PROPERTY GOAL -->
+      <section id="intents">
+        <h2 class="font-display text-3xl font-bold mb-6">
+          What would you like us to do?
+        </h2>
+
+        <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-5">
+
+          <button onclick="setIntent('rent')" class="intent-btn bg-white border border-border rounded-2xl p-6 text-left card-hover active-card" id="intent-rent">
+            <span class="material-symbols-outlined text-secondary text-4xl mb-4">
+              key
+            </span>
+
+            <h3 class="font-semibold text-lg mb-2">
+              Rent My Property
+            </h3>
+
+            <p class="text-muted text-sm">
+              Find tenants and manage rentals professionally.
+            </p>
+          </button>
+
+          <button onclick="setIntent('sell')" class="intent-btn bg-white border border-border rounded-2xl p-6 text-left card-hover" id="intent-sell">
+            <span class="material-symbols-outlined text-secondary text-4xl mb-4">
+              sell
+            </span>
+
+            <h3 class="font-semibold text-lg mb-2">
+              Sell My Property
+            </h3>
+
+            <p class="text-muted text-sm">
+              Renovate, optimize and exit profitably.
+            </p>
+          </button>
+
+          <button onclick="setIntent('manage')" class="intent-btn bg-white border border-border rounded-2xl p-6 text-left card-hover" id="intent-manage">
+            <span class="material-symbols-outlined text-secondary text-4xl mb-4">
+              business
+            </span>
+
+            <h3 class="font-semibold text-lg mb-2">
+              Manage My Property
+            </h3>
+
+            <p class="text-muted text-sm">
+              Full property operations management.
+            </p>
+          </button>
+
+          <button onclick="setIntent('project')" class="intent-btn bg-white border border-border rounded-2xl p-6 text-left card-hover" id="intent-project">
+            <span class="material-symbols-outlined text-secondary text-4xl mb-4">
+              construction
+            </span>
+
+            <h3 class="font-semibold text-lg mb-2">
+              Lead My Project
+            </h3>
+
+            <p class="text-muted text-sm">
+              Fiduciary project oversight and supervision.
+            </p>
+          </button>
+
+        </div>
+      </section>
+
+      <!-- AGREEMENTS -->
+      <section>
+
+        <div class="flex justify-between items-center mb-6">
+          <div>
+            <h2 class="font-display text-3xl font-bold">
+              Available Agreements
+            </h2>
+
+            <p class="text-muted mt-2">
+              Select the agreement that best matches your requirements.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6" id="agreementsContainer">
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- RIGHT -->
+    <aside class="lg:col-span-4">
+
+      <div class="sticky top-28 bg-primary text-white rounded-3xl p-8 shadow-2xl">
+
+        <div class="mb-8">
+
+          <p class="uppercase tracking-[0.3em] text-secondary text-xs mb-3">
+            Agreement Summary
+          </p>
+
+          <h3 class="font-display text-3xl font-bold leading-tight" id="summaryTitle">
+            Property Management Agreement
+          </h3>
+
+        </div>
+
+        <div class="space-y-6 mb-10">
+
+          <div>
+            <p class="text-white/50 text-sm mb-1">
+              Fee Structure
+            </p>
+
+            <p class="font-semibold text-lg" id="summaryFee">
+              8.5% of Gross Rental
+            </p>
+          </div>
+
+          <div>
+            <p class="text-white/50 text-sm mb-1">
+              Agreement Term
+            </p>
+
+            <p class="font-semibold text-lg" id="summaryTerm">
+              12 Months Renewable
+            </p>
+          </div>
+
+          <div>
+            <p class="text-white/50 text-sm mb-1">
+              Operational Model
+            </p>
+
+            <p class="font-semibold text-lg" id="summaryModel">
+              Full Service Property Management
+            </p>
+          </div>
+
+          <div>
+            <p class="text-white/50 text-sm mb-4">
+              Included Responsibilities
+            </p>
+
+            <ul class="space-y-3" id="responsibilitiesList">
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="space-y-4">
+
+          <a href="#" id="agreementDocument" target="_blank"
+             class="flex items-center justify-center gap-2 border border-white/20 rounded-xl py-4 hover:bg-white/10 transition">
+
+            <span class="material-symbols-outlined">
+              description
+            </span>
+
+            View Agreement Document
+          </a>
+
+          <button id="ctaButton"
+                  class="w-full bg-secondary text-primary font-bold py-4 rounded-xl hover:opacity-90 transition">
+            Continue Property Management Setup
+          </button>
+
+          <p class="text-center text-white/50 text-sm leading-relaxed">
+            By continuing, you acknowledge and accept the preliminary terms of the selected agreement.
+          </p>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+  </div>
+
+</main>
+
+<!-- CONTACT INQUIRY FORM -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <div class="bg-white rounded-3xl p-10 shadow-xl border border-border">
+    <h2 class="font-display text-3xl font-bold mb-6">Partner Inquiry</h2>
+    <form id="partner-inquiry-form" class="space-y-4 max-w-2xl">
+      <div>
+        <label class="block text-sm font-medium mb-1">Name</label>
+        <input type="text" class="w-full rounded border-gray-300 p-2" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-1">Email</label>
+        <input type="email" class="w-full rounded border-gray-300 p-2" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-1">Message</label>
+        <textarea class="w-full rounded border-gray-300 p-2" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="bg-primary text-white px-6 py-2 rounded font-medium">Send Inquiry</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white mt-20">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+
+    <div class="grid md:grid-cols-4 gap-10">
+
+      <div>
+        <h3 class="font-display text-2xl font-bold text-secondary mb-4">
+          Isiqhawe Investments
+        </h3>
+
+        <p class="text-white/70 leading-relaxed">
+          Premium property investment, management and project oversight solutions across Southern Africa.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">
+          Services
+        </h4>
+
+        <ul class="space-y-3 text-white/70">
+          <li>Property Management</li>
+          <li>Real Estate Sales</li>
+          <li>Investment Recovery</li>
+          <li>Project Oversight</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">
+          Locations
+        </h4>
+
+        <ul class="space-y-3 text-white/70">
+          <li>Harare</li>
+          <li>Bulawayo</li>
+          <li>Victoria Falls</li>
+          <li>Johannesburg</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold mb-4">
+          Contact
+        </h4>
+
+        <ul class="space-y-3 text-white/70">
+          <li>info@isiqhawe.co.zw</li>
+          <li>+263 77 000 0000</li>
+          <li>Harare, Zimbabwe</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+const agreements = {
+
+  management: {
+    title: "Property Management Agreement",
+    icon: "domain_verification",
+    description:
+      "Full-service property management including tenant sourcing, maintenance coordination and rent collection.",
+
+    fee: "8.5% of Gross Rental",
+    term: "12 Months Renewable",
+    model: "Full Service Property Management",
+
+    responsibilities: [
+      "Tenant Screening",
+      "Maintenance Coordination",
+      "Rent Collection",
+      "Financial Reporting"
+    ],
+
+    cta: "Continue Property Management Setup",
+
+    document: "assets/documents/property_management_agreement.html"
+  },
+
+  lease: {
+    title: "Residential Lease Agreement",
+    icon: "history_edu",
+    description:
+      "Standard residential lease framework with compliance and tenant protection procedures.",
+
+    fee: "Lease Administration Included",
+    term: "6 - 12 Months",
+    model: "Residential Tenant Placement",
+
+    responsibilities: [
+      "Lease Compliance",
+      "Tenant Vetting",
+      "Property Protection",
+      "Rental Administration"
+    ],
+
+    cta: "Proceed To Tenant Terms",
+
+    document: "assets/documents/lease_agreement.html"
+  },
+
+  renovation: {
+    title: "Renovation & Investment Recovery",
+    icon: "architecture",
+    description:
+      "Strategic renovation and structured investment recovery program for underutilized properties.",
+
+    fee: "Profit Share Model",
+    term: "Project Duration",
+    model: "Capital Recovery Strategy",
+
+    responsibilities: [
+      "Renovation Oversight",
+      "Resale Optimization",
+      "Investment Recovery",
+      "Market Positioning"
+    ],
+
+    cta: "Start Investment Assessment",
+
+    document: "assets/documents/renovation_investment_recovery_agreement.html"
+  },
+
+  oversight: {
+    title: "Project Oversight Agreement",
+    icon: "verified_user",
+    description:
+      "Professional fiduciary representation and project supervision for high-value developments.",
+
+    fee: "Custom Fiduciary Fee",
+    term: "Project Based",
+    model: "Client Representation & Oversight",
+
+    responsibilities: [
+      "Contractor Supervision",
+      "Procurement Oversight",
+      "Quality Assurance",
+      "Progress Reporting"
+    ],
+
+    cta: "Begin Project Consultation",
+
+    document: "assets/documents/project_oversight_agreement.html"
+  }
+
+};
+
+const intentMap = {
+  rent: ["management", "lease"],
+  sell: ["renovation"],
+  manage: ["management"],
+  project: ["oversight"]
+};
+
+let currentIntent = "rent";
+let selectedAgreement = "management";
+
+function setIntent(intent){
+
+  currentIntent = intent;
+
+  document.querySelectorAll(".intent-btn").forEach(btn=>{
+    btn.classList.remove("active-card");
+  });
+
+  document.getElementById(`intent-${intent}`)
+    .classList.add("active-card");
+
+  renderAgreements();
+}
+
+function renderAgreements(){
+
+  const container =
+    document.getElementById("agreementsContainer");
+
+  container.innerHTML = "";
+
+  const agreementsToShow =
+    intentMap[currentIntent];
+
+  agreementsToShow.forEach((key,index)=>{
+
+    const agreement = agreements[key];
+
+    if(index === 0){
+      selectedAgreement = key;
+      updateSummary(key);
+    }
+
+    container.innerHTML += `
+
+      <div onclick="selectAgreement('${key}')"
+           id="card-${key}"
+           class="agreement-card bg-white border border-border rounded-2xl p-8 cursor-pointer card-hover ${index === 0 ? 'active-card' : ''}">
+
+          <div class="flex justify-between items-start mb-6">
+
+              <span class="material-symbols-outlined text-secondary text-5xl">
+                ${agreement.icon}
+              </span>
+
+              <span class="w-5 h-5 rounded-full border-2 border-secondary flex items-center justify-center">
+                <span class="w-2.5 h-2.5 bg-secondary rounded-full"></span>
+              </span>
+
+          </div>
+
+          <h3 class="font-display text-2xl font-bold mb-4">
+            ${agreement.title}
+          </h3>
+
+          <p class="text-muted leading-relaxed mb-8">
+            ${agreement.description}
+          </p>
+
+          <div class="flex items-center gap-2 text-secondary font-semibold">
+            <span class="material-symbols-outlined">
+              description
+            </span>
+
+            View Agreement
+          </div>
+
+      </div>
+
+    `;
+  });
+}
+
+function selectAgreement(key){
+
+  selectedAgreement = key;
+
+  document.querySelectorAll(".agreement-card").forEach(card=>{
+    card.classList.remove("active-card");
+  });
+
+  document.getElementById(`card-${key}`)
+    .classList.add("active-card");
+
+  updateSummary(key);
+}
+
+function updateSummary(key){
+
+  const agreement = agreements[key];
+
+  document.getElementById("summaryTitle").innerText =
+    agreement.title;
+
+  document.getElementById("summaryFee").innerText =
+    agreement.fee;
+
+  document.getElementById("summaryTerm").innerText =
+    agreement.term;
+
+  document.getElementById("summaryModel").innerText =
+    agreement.model;
+
+  document.getElementById("ctaButton").innerText =
+    agreement.cta;
+
+  document.getElementById("agreementDocument").href =
+    agreement.document;
+
+  const list =
+    document.getElementById("responsibilitiesList");
+
+  list.innerHTML = "";
+
+  agreement.responsibilities.forEach(item=>{
+
+    list.innerHTML += `
+      <li class="flex items-start gap-3">
+        <span class="material-symbols-outlined text-secondary">
+          check_circle
+        </span>
+
+        <span class="text-white/80">
+          ${item}
+        </span>
+      </li>
+    `;
+  });
+}
+
+renderAgreements();
+
+</script>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/navigation.js"></script>
+<script src="assets/js/partner.js"></script>
+
+</body>
+</html>

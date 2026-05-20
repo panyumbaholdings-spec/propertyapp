@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About Us | Isiqhawe Investments</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Global Theme -->
+    <script src="assets/js/theme-config.js"></script>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+    <!-- About Page CSS -->
+    <style>
+        .about-hero {
+            position: relative;
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .about-hero img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(11, 28, 61, 0.72);
+        }
+
+        .about-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            max-width: 850px;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 800;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.2;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(14px);
+            border-radius: 24px;
+            box-shadow: 0 12px 40px rgba(11, 28, 61, 0.08);
+        }
+
+        .value-card {
+            background: #0b1c3d;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: 0.35s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+            border-color: #d4af37;
+        }
+
+        .leader-card img {
+            transition: 0.4s ease;
+        }
+
+        .leader-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 9px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: rgba(0, 0, 0, 0.08);
+        }
+
+        .timeline-dot {
+            width: 18px;
+            height: 18px;
+            border-radius: 999px;
+            background: #d4af37;
+            border: 4px solid white;
+            position: absolute;
+            left: 0;
+            top: 4px;
+        }
+
+        .cta-glow {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(212, 175, 55, 0.25);
+            filter: blur(120px);
+            border-radius: 999px;
+        }
+    </style>
+</head>
+
+<body class="bg-[#f9f9ff] text-[#141b2b]">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-primary/95 backdrop-blur-md border-b border-white/10">
+
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- LOGO -->
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/images/logo.png" alt="Isiqhawe Investments Logo" class="h-10 w-auto object-contain">
+        <span class="text-2xl font-display font-bold text-white">Isiqhawe Investments</span>
+      </a>
+
+      <!-- DESKTOP MENU -->
+      <div class="hidden md:flex items-center gap-8">
+
+        <a href="index.html"
+           class="nav-link font-medium">
+          Home
+        </a>
+
+        <a href="about_us.html"
+           class="nav-active font-medium">
+          About
+        </a>
+
+        <a href="services.html"
+           class="nav-link font-medium">
+          Services
+        </a>
+
+        <a href="index.html#featured"
+           class="nav-link font-medium">
+          Properties
+        </a>
+
+        <a href="partner.html"
+           class="nav-link font-medium">
+          Partner
+        </a>
+
+        <a href="contact_us.html"
+           class="nav-link font-medium">
+          Contact
+        </a>
+
+      </div>
+
+      <!-- CTA -->
+      <a href="partner.html"
+         class="bg-secondary text-primary px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition">
+
+        List Your Property
+
+      </a>
+
+    </div>
+
+  </nav>
+
+    <!-- HERO -->
+    <section class="about-hero">
+
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+            alt="Isiqhawe Investments">
+
+        <div class="about-overlay"></div>
+
+        <div class="about-content container-custom">
+
+            <p class="uppercase tracking-[6px] text-[#d4af37] mb-5 text-sm font-semibold">
+                Heritage • Growth • Excellence
+            </p>
+
+            <h1 class="heading-xl mb-6">
+                Building Zimbabwe's
+                <span class="text-[#d4af37]">
+                    Next Generation
+                </span>
+                Investment Ecosystem
+            </h1>
+
+            <p class="text-xl text-white/80 max-w-3xl mx-auto leading-relaxed">
+                Isiqhawe Investments is a diversified investment company focused on
+                strategic growth across property, logistics, infrastructure, and
+                technology ventures throughout Zimbabwe and Southern Africa.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- PURPOSE -->
+    <section class="section-padding">
+
+        <div class="container-custom grid lg:grid-cols-2 gap-16 items-center">
+
+            <div>
+
+                <p class="text-[#d4af37] uppercase tracking-[5px] font-semibold mb-4">
+                    Our Vision
+                </p>
+
+                <h2 class="section-title mb-6">
+                    Creating Sustainable Wealth Through Innovation
+                </h2>
+
+                <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                    We believe Zimbabwe's future lies in bold entrepreneurship,
+                    responsible infrastructure development, and technology-driven
+                    investment systems that create long-term value for communities,
+                    investors, and future generations.
+                </p>
+
+                <div class="glass-card p-8 border-l-4 border-[#d4af37]">
+
+                    <h3 class="text-2xl font-bold mb-4">
+                        Our Mission
+                    </h3>
+
+                    <p class="text-gray-600 leading-relaxed italic">
+                        "To build scalable ventures in property, logistics, and
+                        technology through disciplined investment, innovation, and
+                        strategic partnerships."
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="relative">
+
+                <img class="rounded-3xl shadow-2xl"
+                    src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1974&auto=format&fit=crop"
+                    alt="Business Team">
+
+                <div
+                    class="absolute -bottom-8 -left-8 bg-[#d4af37] text-white p-8 rounded-2xl shadow-2xl hidden md:block">
+
+                    <div class="text-4xl font-bold">
+                        10+
+                    </div>
+
+                    <div class="text-sm uppercase tracking-widest mt-2">
+                        Years Combined Experience
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VALUES -->
+    <section class="section-padding bg-[#0b1c3d] text-white">
+
+        <div class="container-custom">
+
+            <div class="text-center max-w-3xl mx-auto mb-20">
+
+                <p class="uppercase tracking-[5px] text-[#d4af37] font-semibold mb-4">
+                    Core Values
+                </p>
+
+                <h2 class="section-title mb-6">
+                    Foundations of Institutional Excellence
+                </h2>
+
+                <p class="text-white/70 text-lg">
+                    Every investment, development, and partnership is guided by
+                    principles that define our long-term vision.
+                </p>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <div class="value-card p-10 rounded-3xl">
+                    <span class="material-symbols-outlined text-5xl text-[#d4af37] mb-6">
+                        account_balance
+                    </span>
+
+                    <h3 class="text-2xl font-bold mb-4">
+                        Heritage
+                    </h3>
+
+                    <p class="text-white/70 leading-relaxed">
+                        Honoring Zimbabwe's foundations while building modern
+                        investment systems for future generations.
+                    </p>
+                </div>
+
+                <div class="value-card p-10 rounded-3xl">
+                    <span class="material-symbols-outlined text-5xl text-[#d4af37] mb-6">
+                        trending_up
+                    </span>
+
+                    <h3 class="text-2xl font-bold mb-4">
+                        Growth
+                    </h3>
+
+                    <p class="text-white/70 leading-relaxed">
+                        Scaling high-impact ventures through strategic capital and
+                        operational discipline.
+                    </p>
+                </div>
+
+                <div class="value-card p-10 rounded-3xl">
+                    <span class="material-symbols-outlined text-5xl text-[#d4af37] mb-6">
+                        workspace_premium
+                    </span>
+
+                    <h3 class="text-2xl font-bold mb-4">
+                        Excellence
+                    </h3>
+
+                    <p class="text-white/70 leading-relaxed">
+                        Maintaining international-quality standards across every
+                        sector we operate in.
+                    </p>
+                </div>
+
+                <div class="value-card p-10 rounded-3xl">
+                    <span class="material-symbols-outlined text-5xl text-[#d4af37] mb-6">
+                        gavel
+                    </span>
+
+                    <h3 class="text-2xl font-bold mb-4">
+                        Integrity
+                    </h3>
+
+                    <p class="text-white/70 leading-relaxed">
+                        Building trust through transparency, accountability, and
+                        ethical business conduct.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="section-padding">
+
+        <div class="container-custom">
+
+            <div class="text-center mb-20">
+
+                <p class="uppercase tracking-[5px] text-[#d4af37] font-semibold mb-4">
+                    Leadership
+                </p>
+
+                <h2 class="section-title">
+                    Visionary Stewardship
+                </h2>
+
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <div class="leader-card">
+                    <div class="overflow-hidden rounded-3xl shadow-xl mb-6">
+                        <img src="assets/images/will.jpg"
+                            alt="Technology Lead" class="w-full aspect-[4/5] object-cover">
+                    </div>
+
+                    <h3 class="text-2xl font-bold mb-2">
+                        Head of Technology
+                    </h3>
+
+                    <p class="text-[#d4af37] uppercase tracking-widest text-sm mb-4">
+                        Founder & CTO
+                    </p>
+
+                    <p class="text-gray-600 leading-relaxed">
+                        Leading software innovation and digital transformation
+                        initiatives across the Isiqhawe ecosystem.
+                    </p>
+                </div>
+
+                <div class="leader-card">
+                    <div class="overflow-hidden rounded-3xl shadow-xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1974&auto=format&fit=crop"
+                            alt="Logistics Lead" class="w-full aspect-[4/5] object-cover">
+                    </div>
+
+                    <h3 class="text-2xl font-bold mb-2">
+                        Head of Logistics
+                    </h3>
+
+                    <p class="text-[#d4af37] uppercase tracking-widest text-sm mb-4">
+                        Founder & COO
+                    </p>
+
+                    <p class="text-gray-600 leading-relaxed">
+                        Optimizing regional transport systems and infrastructure
+                        operations through strategic planning.
+                    </p>
+                </div>
+
+                <div class="leader-card">
+                    <div class="overflow-hidden rounded-3xl shadow-xl mb-6">
+                        <img src="assets/images/bongani.jpg"
+                            alt="Real Estate Lead" class="w-full aspect-[4/5] object-cover">
+                    </div>
+
+                    <h3 class="text-2xl font-bold mb-2">
+                        Head of Real Estate
+                    </h3>
+
+                    <p class="text-[#d4af37] uppercase tracking-widest text-sm mb-4">
+                        Founder & Managing Director
+                    </p>
+
+                    <p class="text-gray-600 leading-relaxed">
+                        Driving property development, acquisitions, and investment
+                        portfolio growth.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="section-padding">
+
+        <div class="container-custom">
+
+            <div class="relative overflow-hidden bg-[#0b1c3d] rounded-[40px] p-16 text-center text-white">
+
+                <div class="cta-glow top-[-100px] right-[-100px]"></div>
+                <div class="cta-glow bottom-[-120px] left-[-100px]"></div>
+
+                <div class="relative z-10 max-w-3xl mx-auto">
+
+                    <h2 class="section-title mb-6">
+                        Partner With Us
+                    </h2>
+
+                    <p class="text-white/70 text-lg leading-relaxed mb-10">
+                        Explore strategic property, infrastructure, and investment
+                        opportunities designed for long-term sustainable growth.
+                    </p>
+
+                    <div class="flex flex-col md:flex-row gap-5 justify-center">
+
+                        <a href="partner.html" class="btn-primary">
+                            Become A Partner
+                        </a>
+
+                        <a href="properties.html" class="btn-outline">
+                            Explore Properties
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-800">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <h3 class="text-3xl font-extrabold text-white mb-5">
+                        Isiqhawe <span class="text-amber-400">Investments</span>
+                    </h3>
+
+                    <p class="text-slate-400 leading-relaxed max-w-lg">
+                        Building the future of African enterprise through
+                        strategic capital, innovation, and generational vision.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-5">
+                        Navigation
+                    </h4>
+
+                    <ul class="space-y-3 text-slate-400">
+                        <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+                        <li><a href="about_us.html" class="hover:text-amber-400 transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-amber-400 transition">Services</a></li>
+                        <li><a href="contact_us.html" class="hover:text-amber-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-5">
+                        Contact
+                    </h4>
+
+                    <ul class="space-y-3 text-slate-400">
+                        <li>Gweru, Zimbabwe</li>
+                        <li>0542258198</li>
+                        <li>panyumbaholdings@gmail.com</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="border-t border-slate-800 mt-16 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+
+                <p class="text-slate-500 text-sm text-center md:text-left">
+                    © 2026 Isiqhawe Investments. All rights reserved.
+                </p>
+
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-500">
+                    <a href="privacy_policy.html" class="hover:text-amber-400 transition">
+                        Privacy Policy
+                    </a>
+
+                    <a href="terms_of_service.html" class="hover:text-amber-400 transition">
+                        Terms of Service
+                    </a>
+
+                    <a href="investor_relations.html" class="hover:text-amber-400 transition">
+                        Investor Relations
+                    </a>
+
+                    <a href="global_offices.html" class="hover:text-amber-400 transition">
+                        Global Offices
+                    </a>
+
+                    <a href="careers.html" class="hover:text-amber-400 transition">
+                        Careers
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+</body>
+
+</html>

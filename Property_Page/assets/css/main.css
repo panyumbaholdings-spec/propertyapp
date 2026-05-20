@@ -1,0 +1,254 @@
+/* =========================================
+   GLOBAL RESET
+========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   BASE
+========================================= */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f9f9ff;
+  color: #141b2b;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================================
+   LAYOUT
+========================================= */
+.container-custom {
+  width: 100%;
+  max-width: 1280px;
+  margin: auto;
+  padding-left: 6%;
+  padding-right: 6%;
+}
+
+.section-padding {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+.heading-xl {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.heading-lg {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.heading-md {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.text-muted {
+  color: #6b7280;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+.btn-primary {
+  background: #d4af37;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.btn-outline {
+  border: 2px solid white;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: #0b1c3d;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  backdrop-filter: blur(12px);
+  background: rgba(11, 28, 61, 0.95);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar-inner {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+
+
+.nav-link:hover,
+.nav-link.active {
+  color: #d4af37;
+}
+
+    .nav-link{
+      position:relative;
+      color:rgba(255,255,255,.75);
+      transition:all .3s ease;
+    }
+
+    .nav-link:hover{
+      color:#d4af37;
+    }
+
+    .nav-active{
+      color:#d4af37;
+    }
+
+    .nav-active::after{
+      content:'';
+      position:absolute;
+      left:0;
+      bottom:-4px;
+      width:100%;
+      height:1px;
+      background:#d4af37;
+    }
+
+/* =========================================
+   HERO
+========================================= */
+.hero-section {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 28, 61, 0.72);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+}
+
+/* =========================================
+   CARDS
+========================================= */
+.card-modern {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow:
+    0px 12px 32px rgba(11,28,61,0.08);
+  transition: 0.4s ease;
+}
+
+.card-modern:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0px 24px 48px rgba(11,28,61,0.14);
+}
+
+/* =========================================
+   VALUES GRID
+========================================= */
+.value-card {
+  background: #0b1c3d;
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 40px;
+  border-radius: 24px;
+  transition: 0.3s ease;
+}
+
+.value-card:hover {
+  border-color: #d4af37;
+}
+
+/* =========================================
+   TIMELINE
+========================================= */
+.timeline-line {
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.footer {
+  background: #0b1c3d;
+  color: white;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+@media (max-width: 768px) {
+
+  .nav-links {
+    display: none;
+  }
+
+  .section-padding {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .heading-xl {
+    font-size: 2.7rem;
+  }
+
+}

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Project Oversight &amp; Client Representation Agreement | Isiqhawe Investments</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-glass": "rgba(11, 28, 61, 0.95)",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#374669",
+                        "surface-container-high": "#e1e8fd",
+                        "secondary-fixed": "#ffe088",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-container": "#7685ab",
+                        "surface-dim": "#d3daef",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#fed65b",
+                        "surface-container": "#e9edff",
+                        "on-secondary-fixed": "#241a00",
+                        "secondary-fixed-dim": "#e9c349",
+                        "inverse-primary": "#b7c6f0",
+                        "on-secondary-fixed-variant": "#574500",
+                        "accent-gradient": "linear-gradient(135deg, #d4af37 0%, #f6d365 100%)",
+                        "secondary": "#735c00",
+                        "primary": "#00030f",
+                        "on-tertiary-container": "#838688",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#c5c6cf",
+                        "inverse-surface": "#293040",
+                        "primary-fixed-dim": "#b7c6f0",
+                        "primary-container": "#0b1c3d",
+                        "surface-tint": "#4f5e82",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#75777f",
+                        "tertiary-fixed-dim": "#c4c7ca",
+                        "surface-container-highest": "#dce2f7",
+                        "on-background": "#141b2b",
+                        "on-tertiary-fixed": "#191c1e",
+                        "tertiary": "#020405",
+                        "tertiary-fixed": "#e0e3e6",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#dce2f7",
+                        "on-secondary-container": "#745c00",
+                        "background": "#f9f9ff",
+                        "on-surface": "#141b2b",
+                        "surface-bright": "#f9f9ff",
+                        "border-subtle": "#e5e7eb",
+                        "text-muted": "#6b7280",
+                        "on-tertiary-fixed-variant": "#44474a",
+                        "on-surface-variant": "#45464e",
+                        "tertiary-container": "#1a1e20",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface": "#f9f9ff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-primary-fixed": "#091a3b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-padding-v": "100px",
+                        "stack-gap-sm": "12px",
+                        "section-padding-h": "8%",
+                        "container-max": "1280px",
+                        "stack-gap-md": "24px",
+                        "gutter": "24px",
+                        "stack-gap-lg": "48px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f1f3ff; /* surface-container-low per style guide */
+            color: #141b2b;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .document-shadow {
+            box-shadow: 0px 12px 32px rgba(11, 28, 61, 0.08);
+        }
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+            .document-shadow { box-shadow: none; }
+            .document-container { padding: 0; margin: 0; max-width: 100%; }
+        }
+        .checkbox-custom:checked {
+            background-color: #735c00;
+            border-color: #735c00;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased">
+<main class="pt-12 pb-24 px-4 md:px-section-padding-h flex flex-col items-center">
+<!-- Action Bar -->
+<div class="w-full max-w-[850px] mb-8 flex justify-between items-center no-print">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-secondary transition-colors" onclick="window.print()">
+<span class="material-symbols-outlined">print</span>
+<span class="font-label-sm text-label-sm">Print Document</span>
+</button>
+<div class="flex gap-4">
+<button class="bg-secondary text-on-primary flex items-center gap-2 px-5 py-2.5 rounded hover:opacity-90 transition-all active:scale-95 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span class="font-label-sm text-label-sm">Download PDF</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-secondary transition-colors">
+<span class="material-symbols-outlined">share</span>
+<span class="font-label-sm text-label-sm">Share</span>
+</button>
+</div>
+</div>
+<!-- Document Container -->
+<div class="document-container bg-white w-full max-w-[850px] p-12 md:p-16 document-shadow rounded-sm relative overflow-hidden">
+<!-- Decorative Heritage Line -->
+<div class="absolute top-0 left-0 w-full h-1.5 bg-accent-gradient"></div>
+<!-- Letterhead Section -->
+<div class="flex flex-col md:flex-row justify-between items-start mb-16 border-b border-outline-variant/20 pb-10">
+<div class="mb-6 md:mb-0">
+<!-- Uploaded Logo https://lh3.googleusercontent.com/aida-public/AB6AXuDh3ZoXSBdtwC-uC2ouD2jhZW5VmV8j8iWB8Fbfic4nmrFUlE3UYaVwX6_Jcp9Kt0G2yUk5TmYNpVqPSmxjCh64peuobv_RPLsR9H-l6W2_fdVGGx16bniexuz9vDRRJdWhCh9A4UqoaXSd5D6xr8FTZP1aQxSJbrj0XR1GOHIEUV0LC6THDzzKCmXgVnDLeJFjHeeelFA3xF7QmJ4--XZ_DKagfjiIbO-axZ2Nxtd7DxFRmr8vyIqKxF5TQcTu6jAbBu3YJ_S97Ss -->
+<img alt="Isiqhawe Investments Logo" class="h-20 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh3ZoXSBdtwC-uC2ouD2jhZW5VmV8j8iWB8Fbfic4nmrFUlE3UYaVwX6_Jcp9Kt0G2yUk5TmYNpVqPSmxjCh64peuobv_RPLsR9H-l6W2_fdVGGx16bniexuz9vDRRJdWhCh9A4UqoaXSd5D6xr8FTZP1aQxSJbrj0XR1GOHIEUV0LC6THDzzKCmXgVnDLeJFjHeeelFA3xF7QmJ4--XZ_DKagfjiIbO-axZ2Nxtd7DxFRmr8vyIqKxF5TQcTu6jAbBu3YJ_S97Ss"/>
+</div>
+<div class="text-right">
+<h2 class="font-label-sm text-label-sm text-primary uppercase mb-2">Corporate Headquarters</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        1236/2 Mkoba 13<br/>
+                        Gweru, Zimbabwe<br/>
+<span class="text-secondary font-semibold">www.isiqhawe.com</span>
+</p>
+</div>
+</div>
+<!-- Document Title -->
+<div class="mb-12">
+<h3 class="font-headline-md text-headline-md text-primary text-center mb-2">Project Oversight &amp; Client Representation Agreement</h3>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant tracking-widest uppercase">Legal Instrument No. {{DATA:DOCUMENT:DOCUMENT_6}}</p>
+</div>
+<!-- CONTENT SECTIONS -->
+<div class="space-y-stack-gap-lg">
+<!-- 1. Introduction -->
+<section>
+<h4 class="font-headline-sm text-headline-sm text-primary border-l-4 border-secondary pl-4 mb-4">1. Agreement Overview</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        This Project Oversight &amp; Client Representation Agreement (the "Agreement") is entered into as of October 24, 2024, by and between Isiqhawe Investments ("the Representative") and the undersigned party ("the Client"). This agreement establishes the framework for fiduciary management and strategic representation.
+                    </p>
+</section>
+<!-- 2. Project Details -->
+<section>
+<h4 class="font-headline-sm text-headline-sm text-primary border-l-4 border-secondary pl-4 mb-4">2. Project Details</h4>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-gap-md bg-surface-container-low p-6 rounded-lg">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Project Reference</span>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Strategic Asset Acquisition — Sector G</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Effective Date</span>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Immediate upon Execution</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Project Location</span>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Southern African Economic Zone</p>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Asset Class</span>
+<p class="font-body-lg text-body-lg font-semibold text-primary">Diversified Equity &amp; Infrastructure</p>
+</div>
+</div>
+</section>
+<!-- 3. Scope of Services -->
+<section>
+<h4 class="font-headline-sm text-headline-sm text-primary border-l-4 border-secondary pl-4 mb-4">3. Scope of Services</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Continuous monitoring of operational benchmarks and risk assessment cycles to ensure project health and stability.</p>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Active representation in all stakeholder negotiations, legal proceedings, and board-level strategic planning sessions.</p>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Financial auditing and transparent reporting on resource allocation, ensuring maximum capital efficiency.</p>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">check_circle</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Procurement management and vendor vetting to maintain the high standard of excellence associated with Isiqhawe.</p>
+</li>
+</ul>
+</section>
+<!-- 4. Fees & Payment Structure -->
+<section>
+<h4 class="font-headline-sm text-headline-sm text-primary border-l-4 border-secondary pl-4 mb-4">4. Fees &amp; Payment Structure</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 italic">Please select the preferred representation tier below:</p>
+<div class="space-y-3">
+<label class="flex items-center p-4 border border-outline-variant/30 rounded-lg hover:border-secondary transition-colors cursor-pointer group">
+<input checked="" class="checkbox-custom w-5 h-5 rounded border-outline focus:ring-secondary text-secondary mr-4" type="checkbox"/>
+<div class="flex-1">
+<p class="font-body-lg text-body-lg font-bold text-primary">Premium Managed Tier</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">3.5% AUM + 15% Performance Carry</p>
+</div>
+</label>
+<label class="flex items-center p-4 border border-outline-variant/30 rounded-lg hover:border-secondary transition-colors cursor-pointer group">
+<input class="checkbox-custom w-5 h-5 rounded border-outline focus:ring-secondary text-secondary mr-4" type="checkbox"/>
+<div class="flex-1">
+<p class="font-body-lg text-body-lg font-bold text-primary">Fixed Retainer Model</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">$25,000 USD Monthly + Variable Expenses</p>
+</div>
+</label>
+<label class="flex items-center p-4 border border-outline-variant/30 rounded-lg hover:border-secondary transition-colors cursor-pointer group">
+<input class="checkbox-custom w-5 h-5 rounded border-outline focus:ring-secondary text-secondary mr-4" type="checkbox"/>
+<div class="flex-1">
+<p class="font-body-lg text-body-lg font-bold text-primary">Custom Hybrid Arrangement</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Subject to Appendix A negotiations</p>
+</div>
+</label>
+</div>
+</section>
+<!-- 5. Spending Authority -->
+<section>
+<h4 class="font-headline-sm text-headline-sm text-primary border-l-4 border-secondary pl-4 mb-4">5. Spending Authority</h4>
+<div class="bg-primary text-on-primary p-6 rounded-lg">
+<p class="font-body-md text-body-md leading-relaxed opacity-90">
+                            The Representative is granted discretionary spending authority for operational expenses up to <span class="text-secondary-fixed font-bold">$50,000.00 USD</span> per billing cycle. Any expenditure exceeding this threshold requires a minimum of 48 hours notice and written authorization from the Client.
+                        </p>
+</div>
+</section>
+<!-- Signature Blocks -->
+<section class="pt-12 mt-12 border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-gap-lg">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-12">On behalf of Isiqhawe Investments</p>
+<div class="border-b border-primary w-full h-12 mb-2 flex items-end px-2">
+<span class="font-label-sm text-label-sm italic text-primary-fixed-dim">Electronic Signature Applied — [ID: ISQ-REP-001]</span>
+</div>
+<p class="font-body-md text-body-md font-bold text-primary">Principal Representative</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Date: October 24, 2024</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-12">Acknowledged by Client</p>
+<div class="border-b-2 border-dashed border-outline-variant w-full h-12 mb-2"></div>
+<p class="font-body-md text-body-md font-bold text-primary">Authorized Signatory</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Date: ________________________</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Institutional Seal Decoration -->
+<div class="absolute bottom-12 right-12 opacity-5 pointer-events-none no-print">
+<span class="material-symbols-outlined text-[180px]">verified_user</span>
+</div>
+</div>
+<!-- Document Footer Note -->
+<p class="mt-8 text-on-surface-variant font-label-sm text-label-sm max-w-[850px] text-center px-4">
+            Confidentiality Notice: This document and its contents are the private property of Isiqhawe Investments and its clients. Unauthorized reproduction or distribution is strictly prohibited.
+        </p>
+</main>
+<script>
+        // Micro-interaction for hover effects on form elements
+        document.querySelectorAll('label').forEach(label => {
+            label.addEventListener('click', () => {
+                const checkbox = label.querySelector('input[type="checkbox"]');
+                if(checkbox.checked) {
+                    document.querySelectorAll('.checkbox-custom').forEach(cb => {
+                        if(cb !== checkbox) cb.checked = false;
+                    });
+                }
+            });
+        });
+
+        // Atmospheric Fade In
+        document.addEventListener('DOMContentLoaded', () => {
+            const doc = document.querySelector('.document-container');
+            doc.style.opacity = '0';
+            doc.style.transform = 'translateY(20px)';
+            doc.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+            
+            setTimeout(() => {
+                doc.style.opacity = '1';
+                doc.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body></html>
